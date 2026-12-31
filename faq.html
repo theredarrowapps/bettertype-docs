@@ -1,486 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ - BetterType: AI Keyboard</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f5f5f7;
-        }
-        
-        .hero {
-            background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
-        }
-        
-        .hero h1 {
-            font-size: 42px;
-            font-weight: 800;
-            margin-bottom: 15px;
-        }
-        
-        .hero p {
-            font-size: 18px;
-            opacity: 0.95;
-        }
-        
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-        
-        .category {
-            background: white;
-            border-radius: 16px;
-            padding: 40px;
-            margin-bottom: 30px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-        
-        .category-title {
-            font-size: 28px;
-            font-weight: 700;
-            color: #4F46E5;
-            margin-bottom: 30px;
-            padding-bottom: 15px;
-            border-bottom: 3px solid #6366F1;
-        }
-        
-        .faq-item {
-            margin-bottom: 30px;
-            padding-bottom: 30px;
-            border-bottom: 1px solid #f0f0f0;
-        }
-        
-        .faq-item:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-        
-        .question {
-            font-size: 18px;
-            font-weight: 700;
-            color: #1d1d1f;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: flex-start;
-        }
-        
-        .question::before {
-            content: "Q:";
-            color: #6366F1;
-            font-weight: 800;
-            margin-right: 10px;
-            flex-shrink: 0;
-        }
-        
-        .answer {
-            font-size: 16px;
-            color: #515154;
-            line-height: 1.8;
-            margin-left: 30px;
-        }
-        
-        .answer::before {
-            content: "A:";
-            color: #4F46E5;
-            font-weight: 700;
-            margin-right: 10px;
-            display: inline-block;
-            margin-left: -30px;
-        }
-        
-        .answer ul, .answer ol {
-            margin: 15px 0 15px 20px;
-        }
-        
-        .answer li {
-            margin-bottom: 8px;
-        }
-        
-        .answer strong {
-            color: #1d1d1f;
-            font-weight: 600;
-        }
-        
-        .highlight {
-            background: #f8f9ff;
-            padding: 15px;
-            border-radius: 8px;
-            margin: 15px 0;
-            border-left: 3px solid #6366F1;
-        }
-        
-        .footer {
-            text-align: center;
-            padding: 40px 20px;
-            background: white;
-            margin-top: 40px;
-            border-radius: 16px;
-        }
-        
-        .footer h3 {
-            font-size: 24px;
-            font-weight: 700;
-            color: #1d1d1f;
-            margin-bottom: 15px;
-        }
-        
-        .footer p {
-            color: #515154;
-            margin-bottom: 20px;
-        }
-        
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 25px;
-            flex-wrap: wrap;
-        }
-        
-        .footer-links a {
-            color: #6366F1;
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.2s;
-        }
-        
-        .footer-links a:hover {
-            color: #4F46E5;
-            text-decoration: underline;
-        }
-        
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 32px;
-            }
-            
-            .category {
-                padding: 25px;
-            }
-            
-            .category-title {
-                font-size: 24px;
-            }
-            
-            .question {
-                font-size: 17px;
-            }
-            
-            .answer {
-                font-size: 15px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ · BetterType: AI Keyboard</title>
+  <meta name="description" content="Answers about setting up BetterType, voice dictation, AI tools, subscriptions and privacy.">
+  <meta name="theme-color" content="#fbfbfe" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <div class="hero">
-        <h1>Frequently Asked Questions</h1>
-        <p>Everything you need to know about BetterType AI Keyboard</p>
+  <header class="top wrap">
+    <a class="brand" href="about.html"><img src="assets/app-icon.png" alt="" width="34" height="34">BetterType</a>
+    <nav aria-label="Pages">
+      <a href="about.html">About</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+  <main>
+<div class="narrow">
+  <div class="head">
+    <h1>Questions and answers</h1>
+    <input class="search" id="q" type="search" placeholder="Search, for example “mic”" aria-label="Search questions" hidden>
+    <p class="note" id="none" role="status" style="margin-top:1rem"></p>
+  </div>
+<section class="group">
+<h2>Getting started</h2>
+<details>
+  <summary>What is BetterType?</summary>
+  <div class="answer"><p>BetterType is a keyboard for iPhone. You can talk to it, type on it, and use AI to fix grammar, change the tone, translate or write a reply. It works in the apps where you already write.</p></div>
+</details>
+<details>
+  <summary>How do I set up the keyboard?</summary>
+  <div class="answer"><ol><li>Open the BetterType app and follow the setup.</li><li>In iOS Settings, open the BetterType page. On iOS 18 and later it is under Settings › Apps › BetterType. On earlier versions it is Settings › BetterType.</li><li>Tap Keyboards, then turn on BetterType and Allow Full Access.</li><li>In any app, hold the globe key and choose BetterType.</li></ol></div>
+</details>
+<details>
+  <summary>Why does it need Full Access?</summary>
+  <div class="answer"><p>iOS blocks keyboards from using the internet unless Full Access is on. Voice and the AI tools need the internet, so they won’t work without it. Basic typing still does.</p><p>Your normal typing is not sent to us. The <a href="privacy.html">privacy policy</a> lists what is sent and when.</p></div>
+</details>
+<details>
+  <summary>Which apps does it work in?</summary>
+  <div class="answer"><p>Almost any app with a text field, including Messages, WhatsApp, Instagram, Mail, Gmail, Slack and LinkedIn. iOS uses its own keyboard for password fields, and some apps, such as banking apps, block other keyboards.</p></div>
+</details>
+<details>
+  <summary>Which iPhones are supported?</summary>
+  <div class="answer"><p>Any iPhone with iOS 16.6 or later. BetterType is made for iPhone and has no separate iPad version.</p></div>
+</details>
+<details>
+  <summary>Do I need an account?</summary>
+  <div class="answer"><p>No. There is no sign-up. Purchases go through your Apple Account.</p></div>
+</details>
+</section>
+<section class="group">
+<h2>Voice dictation</h2>
+<details>
+  <summary>How do I dictate?</summary>
+  <div class="answer"><ol><li>Tap the mic on the BetterType keyboard.</li><li>Say what you want to write.</li><li>Tap the checkmark to type it, or X to throw it away.</li></ol><p>Needs version 1.7.6 or later.</p></div>
+</details>
+<details>
+  <summary>What does it change in what I say?</summary>
+  <div class="answer"><p>It removes filler words and repeats, and fixes grammar and punctuation. It also lays out lists, emails and longer text. It is built to keep your own words and add nothing new, but AI can make mistakes, so read the text before you send it.</p></div>
+</details>
+<details>
+  <summary>Which language can I speak?</summary>
+  <div class="answer"><p>Speak the language you want to write in, and the text stays in that language. The live words on screen follow your iPhone’s language, so they can look wrong when you speak another one. The final text is made from the recording.</p></div>
+</details>
+<details>
+  <summary>Is my voice recorded?</summary>
+  <div class="answer"><p>The keyboard records only while you dictate. When you tap the checkmark, the recording is sent to an AI provider to turn it into text. We don’t save it on our servers. If you tap X, the recording is dropped.</p></div>
+</details>
+<details>
+  <summary>Why did the BetterType app open when I tapped the mic?</summary>
+  <div class="answer"><p>Sometimes iOS won’t let the keyboard use the microphone by itself. The app then opens to start it, and you can go back and keep talking. The orange dot can stay on after that. Your speech is used only while the keyboard shows it is listening. Close the BetterType app to end it.</p></div>
+</details>
+<details>
+  <summary>The mic doesn’t work. What should I check?</summary>
+  <div class="answer"><ol><li>Check that Allow Full Access is on. Voice needs it.</li><li>In iOS Settings, open the BetterType page and turn on Microphone and Speech Recognition.</li><li>Check your internet connection.</li><li>Close the keyboard, open it again and tap the mic.</li></ol></div>
+</details>
+</section>
+<section class="group">
+<h2>Typing</h2>
+<details>
+  <summary>Can I use BetterType as my main keyboard?</summary>
+  <div class="answer"><p>Yes. It has a full set of typing keys, suggestions, autocorrect and emoji. Needs version 1.7.6 or later.</p><p>To make it first in the list, go to Settings › General › Keyboard › Keyboards, tap Edit and drag BetterType to the top.</p></div>
+</details>
+<details>
+  <summary>How does swipe typing work?</summary>
+  <div class="answer"><p>Slide your finger from letter to letter and lift it at the end of the word. It works in English only for now. You can turn it off in the app under Settings.</p></div>
+</details>
+<details>
+  <summary>How do I switch keyboards?</summary>
+  <div class="answer"><p>Tap the globe key to go to the next keyboard, or hold it to pick one from a list.</p></div>
+</details>
+<details>
+  <summary>Can I turn off sounds or vibration?</summary>
+  <div class="answer"><p>Yes. In the app, go to Settings and change Haptic Feedback or Sound Feedback.</p></div>
+</details>
+</section>
+<section class="group">
+<h2>AI tools</h2>
+<details>
+  <summary>What can the AI tools do?</summary>
+  <div class="answer"><ul><li><strong>Fix Grammar</strong> corrects your text.</li><li><strong>Tone</strong> rewrites it in one of 29 tones.</li><li><strong>Translation</strong> covers 51 languages.</li><li><strong>Rephrase</strong> says the same thing another way.</li><li><strong>Reply</strong> writes an answer to a message.</li><li><strong>Continue</strong> carries on from your text.</li><li><strong>Explain</strong> tells you what a text means.</li><li><strong>Ask AI</strong> answers a question.</li><li><strong>Chat AI</strong> and <strong>Email</strong> handle longer work in the app.</li></ul></div>
+</details>
+<details>
+  <summary>Can I change the order of the tools?</summary>
+  <div class="answer"><p>Yes. In the app, go to Settings › Feature Order. You can choose your tones in the Tones tab.</p></div>
+</details>
+<details>
+  <summary>What is Quick Translation?</summary>
+  <div class="answer"><p>It saves two languages you often switch between, so you don’t have to pick them each time. Set it in the app under Settings › Quick Translation.</p></div>
+</details>
+<details>
+  <summary>Which AI does BetterType use?</summary>
+  <div class="answer"><p>Google Gemini by default. Voice recordings always go to Gemini. We can switch other tools to OpenAI, Anthropic or xAI if one does the job better.</p></div>
+</details>
+<details>
+  <summary>Does it work offline?</summary>
+  <div class="answer"><p>Typing works offline. Voice and the AI tools need an internet connection.</p></div>
+</details>
+</section>
+<section class="group">
+<h2>Free use and subscriptions</h2>
+<details>
+  <summary>Is BetterType free?</summary>
+  <div class="answer"><p>You get a number of free uses every day for voice and the AI tools. The count resets at midnight. When you run out, you can keep typing as normal or subscribe for unlimited use.</p></div>
+</details>
+<details>
+  <summary>What does the paid plan include?</summary>
+  <div class="answer"><p>Unlimited use of voice and all the AI tools. The plans and prices for your country are shown in the app before you buy.</p></div>
+</details>
+<details>
+  <summary>Is there a free trial?</summary>
+  <div class="answer"><p>Sometimes. If a trial is available to you, the app shows its length and the price that follows before you confirm.</p></div>
+</details>
+<details>
+  <summary>How do I cancel?</summary>
+  <div class="answer"><ol><li>Open iOS Settings and tap your name.</li><li>Tap Subscriptions, then BetterType.</li><li>Tap Cancel Subscription.</li></ol><p>Cancel at least 24 hours before the renewal date to avoid the next charge. You keep access until the period you paid for ends. Deleting the app does not cancel a subscription.</p></div>
+</details>
+<details>
+  <summary>How do I get a refund?</summary>
+  <div class="answer"><p>Apple handles App Store payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></div>
+</details>
+<details>
+  <summary>I paid, but the app says I’m on the free plan</summary>
+  <div class="answer"><p>Open the BetterType app and connect to the internet. If the subscription screen appears, tap Restore. Use the same Apple Account you bought with.</p></div>
+</details>
+</section>
+<section class="group">
+<h2>Privacy</h2>
+<details>
+  <summary>Do you see what I type?</summary>
+  <div class="answer"><p>No. Normal typing, suggestions and autocorrect run on your iPhone. Text leaves your iPhone only when you use an AI tool, and then only what that tool needs.</p></div>
+</details>
+<details>
+  <summary>Do you store my text or recordings?</summary>
+  <div class="answer"><p>We don’t save them on our servers. They pass through our server to the AI provider, which handles them under its own terms.</p></div>
+</details>
+<details>
+  <summary>Do you collect any data?</summary>
+  <div class="answer"><p>Yes. We use analytics and crash reports tied to a random ID, so we can see which features are used and what breaks. They don’t include your messages. See the <a href="privacy.html">privacy policy</a> for the full list.</p></div>
+</details>
+</section>
+<section class="group">
+<h2>Widgets</h2>
+<details>
+  <summary>How do I add a widget?</summary>
+  <div class="answer"><ol><li>Go to your Home Screen and hold an empty spot.</li><li>Tap Edit, then Add Widget. On older iOS versions, tap + at the top.</li><li>Search for BetterType.</li><li>Pick a size and tap Add Widget.</li></ol></div>
+</details>
+<details>
+  <summary>What does the widget show?</summary>
+  <div class="answer"><p>The time you saved this month by talking, fixing text and translating. It is an estimate based on how long typing usually takes.</p></div>
+</details>
+</section>
+<div class="panel help">
+  <div><h2>Still stuck?</h2><p>Email us and tell us your iPhone model, iOS version and app version.</p></div>
+  <a class="btn" href="mailto:theredarrowapp@gmail.com?subject=BetterType%20support">Email support</a>
+</div>
+</div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <span class="note">© 2025–2026 BetterType</span>
+      <a href="mailto:theredarrowapp@gmail.com">theredarrowapp@gmail.com</a>
     </div>
-    
-    <div class="container">
-        <!-- Getting Started -->
-        <div class="category">
-            <h2 class="category-title">Getting Started</h2>
-            
-            <div class="faq-item">
-                <div class="question">What is BetterType AI Keyboard?</div>
-                <div class="answer">BetterType AI Keyboard is an AI-powered keyboard for iOS that helps you write better across all your apps. It offers grammar correction, tone adjustment in 22+ styles, AI-powered writing assistance, and translation to 44+ languages - all directly from your keyboard.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">How do I install the BetterType keyboard?</div>
-                <div class="answer">After downloading the app:
-                    <ol>
-                        <li>Open the BetterType app and complete the onboarding</li>
-                        <li>Go to iOS Settings → General → Keyboard → Keyboards</li>
-                        <li>Tap "Add New Keyboard"</li>
-                        <li>Select "BetterType" from the list</li>
-                        <li>Enable "Allow Full Access" for best functionality</li>
-                        <li>Tap the globe icon 🌐 in any app to switch to BetterType</li>
-                    </ol>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Why does the keyboard need "Full Access"?</div>
-                <div class="answer">Full Access allows BetterType to send your text to AI models for processing (grammar fixes, tone changes, translations, etc.). Without it, the keyboard cannot provide AI-powered features. Your privacy is protected - see our Privacy section below for details.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Which apps work with BetterType?</div>
-                <div class="answer">BetterType works with virtually any iOS app that accepts text input, including Instagram, WhatsApp, Telegram, Gmail, Slack, Discord, Twitter/X, LinkedIn, iMessage, Reddit, TikTok, Snapchat, Tinder, Bumble, Hinge, Notes, and many more.</div>
-            </div>
-        </div>
-        
-        <!-- Features -->
-        <div class="category">
-            <h2 class="category-title">Features</h2>
-            
-            <div class="faq-item">
-                <div class="question">What's the difference between the 4 main features?</div>
-                <div class="answer">
-                    <div class="highlight">
-                        <strong>Grammar Fix:</strong> Corrects spelling, grammar, and punctuation errors while preserving your original meaning and tone<br><br>
-                        <strong>Change Tone:</strong> Rewrites your text in 22 different styles (Formal, Casual, Friendly, Confident, Professional, Enthusiastic, etc.)<br><br>
-                        <strong>Ask AI:</strong> Get intelligent answers to questions or help writing content from scratch<br><br>
-                        <strong>Translation:</strong> Translate text between 44+ languages instantly
-                    </div>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">What tones are available?</div>
-                <div class="answer">BetterType offers 22 tones across 4 categories:
-                    <ul>
-                        <li><strong>Communication:</strong> Formal, Casual, Friendly, Confident, Humble, Persuasive, Humanize, Polish</li>
-                        <li><strong>Emotional:</strong> Enthusiastic, Empathetic, Motivational, Calming, Fun, Inspirational</li>
-                        <li><strong>Creative:</strong> Storytelling, Educational, Promotional, Testimonial, Creative</li>
-                        <li><strong>Platform-Specific:</strong> Social Media, Email, Blog, Sales</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Can I control the length of responses?</div>
-                <div class="answer">Yes! Most features offer content size options:
-                    <ul>
-                        <li><strong>Short:</strong> Concise, brief responses</li>
-                        <li><strong>Default:</strong> Balanced length</li>
-                        <li><strong>Long:</strong> More detailed and comprehensive</li>
-                        <li><strong>Structured:</strong> Organized with formatting (for certain tones)</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Which languages does BetterType support for translation?</div>
-                <div class="answer">BetterType supports 44+ languages including Arabic, Bengali, Bulgarian, Chinese (Simplified & Traditional), Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Vietnamese, and many more.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Does BetterType support multiple response alternatives?</div>
-                <div class="answer">Yes! For many features, BetterType generates multiple variants of responses, allowing you to choose the option that best fits your needs.</div>
-            </div>
-        </div>
-        
-        <!-- Subscription & Pricing -->
-        <div class="category">
-            <h2 class="category-title">Subscription & Pricing</h2>
-            
-            <div class="faq-item">
-                <div class="question">What subscription tiers does BetterType offer?</div>
-                <div class="answer">BetterType offers three tiers:
-                    <ul>
-                        <li><strong>Free:</strong> Limited access to basic features</li>
-                        <li><strong>Starter:</strong> Full access to Grammar Fix and Tone Change features</li>
-                        <li><strong>Pro:</strong> All features including Ask AI (premium feature), unlimited usage, and all future features</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Is there a free trial?</div>
-                <div class="answer">Yes! New users get a 3-day free trial to experience all Pro features before committing to a subscription.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">What are the payment options?</div>
-                <div class="answer">BetterType offers both monthly and yearly subscription billing. Yearly subscriptions typically offer better value with significant savings compared to monthly billing.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">How do I cancel my subscription?</div>
-                <div class="answer">To cancel:
-                    <ol>
-                        <li>Open iOS Settings</li>
-                        <li>Tap your Apple ID at the top</li>
-                        <li>Go to Subscriptions</li>
-                        <li>Select BetterType</li>
-                        <li>Tap "Cancel Subscription"</li>
-                    </ol>
-                    Your access continues until the end of your current billing period.
-                </div>
-            </div>
-            
-
-        </div>
-        
-        <!-- Privacy & Security -->
-        <div class="category">
-            <h2 class="category-title">Privacy & Security</h2>
-            
-            <div class="faq-item">
-                <div class="question">Is my data private and secure?</div>
-                <div class="answer">Yes. BetterType offers two privacy modes:
-                    <div class="highlight">
-                        <strong>Privacy Mode:</strong> Maximum privacy with no usage data collection<br><br>
-                        <strong>Help Improve Mode:</strong> Anonymous usage data to improve the product (no sensitive content stored)
-                    </div>
-                    Your typed text is sent to AI providers (like Google Gemini) for processing but is never stored by BetterType. API keys and sensitive data are stored securely in iOS Keychain.
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">What data does BetterType collect?</div>
-                <div class="answer">BetterType collects:
-                    <ul>
-                        <li><strong>Never Collected:</strong> Your actual keyboard input/text content</li>
-                        <li><strong>Optionally Collected</strong> (if you enable "Help Improve"): Anonymous feature usage analytics, app integration data, subscription status</li>
-                        <li><strong>Always Secure:</strong> Payment information (handled by Apple), subscription details</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Which AI models does BetterType use?</div>
-                <div class="answer">BetterType uses state-of-the-art AI models from multiple providers:
-                    <ul>
-                        <li>Google Gemini (primary provider)</li>
-                        <li>Support for OpenAI, Anthropic Claude, and Grok models</li>
-                        <li>Different models are optimized for different tasks (grammar uses lightweight models, creative tasks use more capable models)</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Does BetterType work offline?</div>
-                <div class="answer">No, BetterType requires an internet connection to access AI models for text processing. However, subscription validation has offline fallback to ensure the keyboard works even with temporary connection issues.</div>
-            </div>
-        </div>
-        
-        <!-- Keyboard Usage & Troubleshooting -->
-        <div class="category">
-            <h2 class="category-title">Keyboard Usage & Troubleshooting</h2>
-            
-            <div class="faq-item">
-                <div class="question">How do I switch between BetterType and my default keyboard?</div>
-                <div class="answer">Tap the globe icon 🌐 on your keyboard to cycle through all installed keyboards, including BetterType and your system keyboard.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">The keyboard isn't showing up. What should I do?</div>
-                <div class="answer">Check these common issues:
-                    <ul>
-                        <li>Ensure you've added BetterType in Settings → General → Keyboard → Keyboards</li>
-                        <li>Verify "Allow Full Access" is enabled</li>
-                        <li>Restart the app you're typing in</li>
-                        <li>Restart your iPhone if the issue persists</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Why can't I use Ask AI?</div>
-                <div class="answer">Ask AI is a premium feature available only to Pro subscribers. Upgrade your subscription in the app to unlock this feature.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">The keyboard feels slow. How can I fix this?</div>
-                <div class="answer">AI processing takes a few seconds. If it's unusually slow:
-                    <ul>
-                        <li>Check your internet connection</li>
-                        <li>Ensure you're on the latest version of BetterType</li>
-                        <li>Try restarting the app</li>
-                        <li>Contact support if the issue persists</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Can I use BetterType as my default keyboard?</div>
-                <div class="answer">Yes! iOS allows you to set BetterType as your primary keyboard, though you can always switch back using the globe icon. However, for security-sensitive fields (like passwords), iOS automatically switches to the system keyboard.</div>
-            </div>
-        </div>
-        
-        <!-- Account & Support -->
-        <div class="category">
-            <h2 class="category-title">Account & Support</h2>
-            
-            <div class="faq-item">
-                <div class="question">Do I need to create an account?</div>
-                <div class="answer">You can use BetterType with just your Apple ID for subscription management. Additional account features may be available for profile customization and settings sync.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">How do I contact support?</div>
-                <div class="answer">For support, feedback, or questions, reach out through:
-                    <ul>
-                        <li>In-app support option</li>
-                        <li>Email: theredarrowapp@gmail.com</li>
-                        <li>Privacy Policy and Terms of Service available in the app settings</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">What iOS version do I need?</div>
-                <div class="answer">BetterType requires iOS 18.2 or later. Always keep your iOS updated for the best experience.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Can I use BetterType on iPad?</div>
-                <div class="answer">BetterType is designed for iPhone but may work on iPad depending on the app configuration.</div>
-            </div>
-        </div>
-        
-        <!-- Tips & Best Practices -->
-        <div class="category">
-            <h2 class="category-title">Tips & Best Practices</h2>
-            
-            <div class="faq-item">
-                <div class="question">How can I get the best results from BetterType?</div>
-                <div class="answer">
-                    <ul>
-                        <li><strong>For Grammar:</strong> Type your message normally, then tap Grammar Fix</li>
-                        <li><strong>For Tone:</strong> Write your message first, then select the appropriate tone for your audience</li>
-                        <li><strong>For Ask AI:</strong> Be specific in your questions or requests</li>
-                        <li><strong>For Translation:</strong> Type in your native language, then select the target language</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">What should I do during the onboarding challenges?</div>
-                <div class="answer">The onboarding includes 4 interactive demos to help you learn each feature. Complete them to understand how to use BetterType effectively in real situations.</div>
-            </div>
-            
-            <div class="faq-item">
-                <div class="question">Can I customize the tones?</div>
-                <div class="answer">Currently, BetterType offers 22 pre-configured tones optimized for different scenarios. Tone customization features may be added in future updates.</div>
-            </div>
-        </div>
-        
-        <!-- Footer -->
-        <div class="footer">
-            <h3>Still Have Questions?</h3>
-            <p>We're here to help! Reach out to our support team.</p>
-            <p><strong>Email:</strong> <a href="mailto:theredarrowapp@gmail.com" style="color: #6366F1; text-decoration: none;">theredarrowapp@gmail.com</a></p>
-            
-            <div class="footer-links">
-                <a href="https://isebastin.github.io/bettertype-docs/about.html">About</a>
-                <a href="https://isebastin.github.io/bettertype-docs/privacy.html">Privacy Policy</a>
-                <a href="https://isebastin.github.io/bettertype-docs/terms.html">Terms of Service</a>
-            </div>
-            
-            <p style="margin-top: 30px; color: #86868b; font-size: 14px;">© 2025 BetterType. All rights reserved.</p>
-        </div>
-    </div>
+  </footer>
+  <script>
+    // Filters questions by words in the question or the answer. Without JavaScript the box stays hidden.
+    const q = document.getElementById("q"), none = document.getElementById("none");
+    q.hidden = false;
+    q.addEventListener("input", () => {
+      const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let found = 0;
+      document.querySelectorAll(".group").forEach(group => {
+        let shown = 0;
+        group.querySelectorAll("details").forEach(d => {
+          const text = d.textContent.toLowerCase();
+          d.hidden = !words.every(w => text.includes(w));
+          if (!d.hidden) shown++;
+        });
+        group.hidden = !shown;
+        found += shown;
+      });
+      none.textContent = found ? "" : "Nothing found. Try another word, or email us below.";
+    });
+  </script>
 </body>
 </html>
